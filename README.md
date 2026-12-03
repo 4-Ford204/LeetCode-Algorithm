@@ -1572,6 +1572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0856-score-of-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1021-remove-outermost-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1868,6 +1869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1919,6 +1921,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
+| [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -1949,6 +1952,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
