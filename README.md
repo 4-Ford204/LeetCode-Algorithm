@@ -868,6 +868,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
@@ -1283,6 +1284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
