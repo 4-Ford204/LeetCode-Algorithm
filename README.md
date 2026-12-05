@@ -869,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
@@ -1575,6 +1576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1650,6 +1652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
