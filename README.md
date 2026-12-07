@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -870,6 +871,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Design
 |  |
 | ------- |
@@ -1228,6 +1230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
