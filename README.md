@@ -559,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
+| [2256-minimum-average-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -1708,6 +1709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3364-minimum-positive-sum-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2256-minimum-average-difference) |
 ## Graph
 |  |
 | ------- |
