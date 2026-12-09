@@ -560,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -712,6 +713,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2910-minimum-number-of-groups-to-create-a-valid-assignment](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2910-minimum-number-of-groups-to-create-a-valid-assignment) |
 | [1357-apply-discount-every-n-orders](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
 | ------- |
@@ -873,6 +875,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 ## Design
 |  |
 | ------- |
@@ -1827,6 +1830,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2292-counting-words-with-a-given-prefix](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2292-counting-words-with-a-given-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 ## Linked List
 |  |
 | ------- |
