@@ -561,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
+| [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -714,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
+| [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -1660,6 +1662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
