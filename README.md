@@ -563,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
 |  |
 | ------- |
@@ -1492,6 +1493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
@@ -1555,6 +1557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 ## Stack
 |  |
 | ------- |
@@ -1946,6 +1949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
