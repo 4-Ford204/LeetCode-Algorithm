@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
