@@ -567,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -885,6 +886,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3983-subsequence-after-one-replacement) |
 | [1844-replace-all-digits-with-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Design
 |  |
 | ------- |
@@ -1305,6 +1307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3983-subsequence-after-one-replacement) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Math
 |  |
 | ------- |
