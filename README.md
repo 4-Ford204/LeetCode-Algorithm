@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [0191-number-of-1-bits](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0191-number-of-1-bits) |
+| [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 ## Array
 |  |
 | ------- |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
@@ -889,6 +891,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 ## Design
 |  |
 | ------- |
@@ -1073,6 +1076,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
