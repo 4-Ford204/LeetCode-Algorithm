@@ -1458,6 +1458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3360-stone-removal-game) |
 | [1201-ugly-number-iii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [0319-bulb-switcher](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0319-bulb-switcher) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -2095,6 +2096,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3462-vowels-game-in-a-string](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3462-vowels-game-in-a-string) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
+| [0319-bulb-switcher](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0319-bulb-switcher) |
 ## Topological Sort
 |  |
 | ------- |
