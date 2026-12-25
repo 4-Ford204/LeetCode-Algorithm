@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [0191-number-of-1-bits](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
 ## Array
 |  |
 | ------- |
@@ -1459,6 +1460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [0319-bulb-switcher](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -1509,6 +1511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
+| [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -1966,6 +1969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [0144-binary-tree-preorder-traversal](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [1992-find-all-groups-of-farmland](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
+| [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
