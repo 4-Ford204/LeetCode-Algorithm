@@ -895,6 +895,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
+| [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -1464,6 +1465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [0319-bulb-switcher](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -1695,6 +1697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2295-replace-elements-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
