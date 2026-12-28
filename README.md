@@ -571,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -1751,6 +1752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Graph
 |  |
 | ------- |
