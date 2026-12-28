@@ -897,6 +897,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 | [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
+| [0168-excel-sheet-column-title](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0168-excel-sheet-column-title) |
 ## Design
 |  |
 | ------- |
@@ -1467,6 +1468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
+| [0168-excel-sheet-column-title](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0168-excel-sheet-column-title) |
 ## Breadth-First Search
 |  |
 | ------- |
