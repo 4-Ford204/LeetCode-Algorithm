@@ -572,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -729,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 | [3842-toggle-light-bulbs](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -898,6 +900,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0389-find-the-difference) |
 | [3894-traffic-signal-color](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3894-traffic-signal-color) |
 | [0168-excel-sheet-column-title](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0168-excel-sheet-column-title) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Design
 |  |
 | ------- |
@@ -1819,6 +1822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2029-stone-game-ix) |
 | [1267-count-servers-that-communicate](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1267-count-servers-that-communicate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Shortest Path
 |  |
 | ------- |
