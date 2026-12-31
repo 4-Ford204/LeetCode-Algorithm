@@ -2275,6 +2275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [1615-maximal-network-rank](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1615-maximal-network-rank) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [1791-find-center-of-star-graph](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1791-find-center-of-star-graph) |
 ## Union-Find
 |  |
 | ------- |
