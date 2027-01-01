@@ -988,6 +988,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/2089-find-target-indices-after-sorting-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1201-ugly-number-iii](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/1201-ugly-number-iii) |
+| [0278-first-bad-version](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0278-first-bad-version) |
 ## Sorting
 |  |
 | ------- |
@@ -2071,6 +2072,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0374-guess-number-higher-or-lower) |
+| [0278-first-bad-version](https://github.com/4-Ford204/LeetCode-Algorithm/tree/master/0278-first-bad-version) |
 ## Backtracking
 |  |
 | ------- |
